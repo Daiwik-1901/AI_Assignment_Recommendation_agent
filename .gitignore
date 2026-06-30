@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+.uvicorn.*
+.cache/
+.pytest_cache/
+.fastembed_cache/

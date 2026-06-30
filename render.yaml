@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: shl-recommender
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false          # set in the Render dashboard (secret)
+      - key: GROQ_API_KEY2   # optional 2nd Groq key — rotated to 2x the rate budget
+        sync: false
+      - key: GEMINI_API_KEY  # optional cross-provider fallback
+        sync: false
+      - key: GROQ_MODEL
+        value: llama-3.1-8b-instant

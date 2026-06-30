@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.git/
+.venv/
+eval/
+scripts/
+data/shl_product_catalog.json
+*.log
+.uvicorn.*
+.pytest_cache/
+README.md
+approach.md
